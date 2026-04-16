@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harborview Hotel — Stay by the water</title>
+    <meta
+      name="description"
+      content="Harborview Hotel — modern rooms, ocean views, spa, dining, and easy online booking."
+    />
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-elevate-on-scroll>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Harborview Hotel home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Harborview</span>
+          <span class="brand-sub">Hotel</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a href="#rooms">Rooms</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-primary btn-small" href="#book" data-cta-book>Book now</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="pill">
+              <span class="dot" aria-hidden="true"></span>
+              Ocean-view stays • Downtown walkable
+            </p>
+            <h1>Stay where the city meets the sea.</h1>
+            <p class="lead">
+              A calm, modern hotel with bright rooms, a rooftop lounge, spa
+              treatments, and fast check‑in. Designed for weekends, weddings, and
+              work trips.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#book">Check availability</a>
+              <a class="btn btn-ghost" href="#rooms">Explore rooms</a>
+            </div>
+
+            <dl class="hero-stats" aria-label="Hotel highlights">
+              <div class="stat">
+                <dt>4.8/5</dt>
+                <dd>Guest rating</dd>
+              </div>
+              <div class="stat">
+                <dt>2 min</dt>
+                <dd>To the waterfront</dd>
+              </div>
+              <div class="stat">
+                <dt>24/7</dt>
+                <dd>Front desk</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-card" aria-label="Featured image">
+            <div class="hero-image" role="img" aria-label="Sunset over a harbor"></div>
+            <div class="hero-card-overlay">
+              <div class="overlay-row">
+                <div class="badge">
+                  <span class="badge-title">Free cancellation</span>
+                  <span class="badge-sub">Up to 24 hours before check‑in</span>
+                </div>
+                <div class="badge">
+                  <span class="badge-title">Best rate</span>
+                  <span class="badge-sub">Direct booking perks</span>
+                </div>
+              </div>
+              <div class="overlay-row overlay-row-bottom">
+                <div class="mini">
+                  <span class="mini-kicker">Check‑in</span>
+                  <span class="mini-value">3:00 PM</span>
+                </div>
+                <div class="mini">
+                  <span class="mini-kicker">Check‑out</span>
+                  <span class="mini-value">11:00 AM</span>
+                </div>
+                <div class="mini">
+                  <span class="mini-kicker">Wi‑Fi</span>
+                  <span class="mini-value">Included</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="book" aria-label="Booking">
+        <div class="container">
+          <div class="section-head">
+            <h2>Book your stay</h2>
+            <p>Demo booking form (no payments). You can connect it to a backend later.</p>
+          </div>
+
+          <form class="booking" data-booking-form>
+            <div class="field">
+              <label for="checkin">Check‑in</label>
+              <input id="checkin" name="checkin" type="date" required />
+            </div>
+            <div class="field">
+              <label for="checkout">Check‑out</label>
+              <input id="checkout" name="checkout" type="date" required />
+            </div>
+            <div class="field">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests" required>
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="room">Room</label>
+              <select id="room" name="room" required>
+                <option value="harbor-king" selected>Harbor King</option>
+                <option value="city-queen">City Queen</option>
+                <option value="family-suite">Family Suite</option>
+              </select>
+            </div>
+
+            <button class="btn btn-primary booking-submit" type="submit">
+              See rates
+            </button>
+
+            <p class="form-note" role="status" aria-live="polite" data-form-status>
+              Tip: pick dates to see a price estimate.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="rooms" aria-label="Rooms">
+        <div class="container">
+          <div class="section-head">
+            <h2>Rooms & suites</h2>
+            <p>Soft linens, blackout shades, and thoughtful details in every room.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-media gradient-1" role="img" aria-label="Harbor King room"></div>
+              <div class="card-body">
+                <h3>Harbor King</h3>
+                <p class="muted">King bed • Water view • Rain shower</p>
+                <ul class="list">
+                  <li>Work desk + fast Wi‑Fi</li>
+                  <li>Mini fridge + espresso</li>
+                  <li>Sound‑quiet windows</li>
+                </ul>
+                <div class="card-foot">
+                  <span class="price"><strong>$179</strong> / night</span>
+                  <a class="btn btn-ghost btn-small" href="#book">Book</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media gradient-2" role="img" aria-label="City Queen room"></div>
+              <div class="card-body">
+                <h3>City Queen</h3>
+                <p class="muted">Queen bed • Skyline view • Walk‑in closet</p>
+                <ul class="list">
+                  <li>Smart TV + streaming</li>
+                  <li>In‑room safe</li>
+                  <li>Gym access included</li>
+                </ul>
+                <div class="card-foot">
+                  <span class="price"><strong>$149</strong> / night</span>
+                  <a class="btn btn-ghost btn-small" href="#book">Book</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media gradient-3" role="img" aria-label="Family Suite"></div>
+              <div class="card-body">
+                <h3>Family Suite</h3>
+                <p class="muted">2 rooms • Sofa bed • Extra space</p>
+                <ul class="list">
+                  <li>Dining nook</li>
+                  <li>Kid‑friendly amenities</li>
+                  <li>Late checkout (when available)</li>
+                </ul>
+                <div class="card-foot">
+                  <span class="price"><strong>$239</strong> / night</span>
+                  <a class="btn btn-ghost btn-small" href="#book">Book</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="amenities" aria-label="Amenities">
+        <div class="container">
+          <div class="section-head">
+            <h2>Everything you need</h2>
+            <p>Comfort-first amenities for rest, focus, and celebrations.</p>
+          </div>
+
+          <div class="amenities">
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">☕</div>
+              <h3>Breakfast & coffee</h3>
+              <p class="muted">Local pastries, espresso bar, and grab‑and‑go options.</p>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">🧖</div>
+              <h3>Spa & sauna</h3>
+              <p class="muted">Massages, facials, and a quiet sauna for unwinding.</p>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">🏋️</div>
+              <h3>Fitness studio</h3>
+              <p class="muted">Modern equipment, towels provided, open 24/7.</p>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">🚗</div>
+              <h3>Parking</h3>
+              <p class="muted">Secure onsite parking with EV charging available.</p>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">📶</div>
+              <h3>Fast Wi‑Fi</h3>
+              <p class="muted">Reliable connection for meetings, streaming, and work.</p>
+            </div>
+            <div class="amenity">
+              <div class="icon" aria-hidden="true">🥂</div>
+              <h3>Rooftop lounge</h3>
+              <p class="muted">Golden-hour views, small plates, and signature cocktails.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="gallery" aria-label="Gallery">
+        <div class="container">
+          <div class="section-head">
+            <h2>Gallery</h2>
+            <p>A few glimpses of the vibe. Swap these placeholders with real photos anytime.</p>
+          </div>
+
+          <div class="gallery">
+            <div class="shot shot-a" aria-label="Lobby" role="img"></div>
+            <div class="shot shot-b" aria-label="Room details" role="img"></div>
+            <div class="shot shot-c" aria-label="Rooftop lounge" role="img"></div>
+            <div class="shot shot-d" aria-label="Spa" role="img"></div>
+            <div class="shot shot-e" aria-label="Dining" role="img"></div>
+            <div class="shot shot-f" aria-label="Waterfront" role="img"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews" aria-label="Guest reviews">
+        <div class="container">
+          <div class="section-head">
+            <h2>Guests say it best</h2>
+            <p>Realistic sample reviews you can replace with your own.</p>
+          </div>
+
+          <div class="quotes">
+            <figure class="quote">
+              <blockquote>
+                “Beautiful rooms and the staff was genuinely helpful. We walked
+                everywhere and the harbor sunsets were incredible.”
+              </blockquote>
+              <figcaption>
+                <span class="avatar" aria-hidden="true">A</span>
+                <span>
+                  <strong>Alex</strong>
+                  <span class="muted">Weekend getaway</span>
+                </span>
+              </figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>
+                “Fast Wi‑Fi, quiet at night, and the rooftop lounge made this a
+                perfect business stay. Check‑in was easy.”
+              </blockquote>
+              <figcaption>
+                <span class="avatar" aria-hidden="true">M</span>
+                <span>
+                  <strong>Maria</strong>
+                  <span class="muted">Work trip</span>
+                </span>
+              </figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>
+                “The suite gave our family plenty of space. Breakfast options were
+                great, and the waterfront is right there.”
+              </blockquote>
+              <figcaption>
+                <span class="avatar" aria-hidden="true">J</span>
+                <span>
+                  <strong>Jordan</strong>
+                  <span class="muted">Family stay</span>
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contact" aria-label="Contact">
+        <div class="container contact-grid">
+          <div>
+            <div class="section-head">
+              <h2>Contact</h2>
+              <p>Questions, group rates, events, or special requests — reach out.</p>
+            </div>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <h3>Address</h3>
+                <p class="muted">
+                  100 Seaview Ave<br />
+                  Harbor City, HC 10001
+                </p>
+              </div>
+              <div class="contact-card">
+                <h3>Phone</h3>
+                <p class="muted"><a href="tel:+10000000000">+1 (000) 000‑0000</a></p>
+              </div>
+              <div class="contact-card">
+                <h3>Email</h3>
+                <p class="muted">
+                  <a href="mailto:hello@harborviewhotel.example">hello@harborviewhotel.example</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="map-hint" aria-label="Map placeholder">
+              <div class="map" role="img" aria-label="Map preview placeholder"></div>
+              <p class="muted">
+                Add a Google Maps / Mapbox embed here when you’re ready.
+              </p>
+            </div>
+          </div>
+
+          <form class="message" data-message-form>
+            <h3>Send a message</h3>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic">
+                <option>General question</option>
+                <option>Group booking</option>
+                <option>Events & weddings</option>
+                <option>Accessibility</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send</button>
+            <p class="form-note" role="status" aria-live="polite" data-message-status>
+              We’ll reply within 1–2 business days.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">Harborview</span>
+          <span class="muted">Modern stays by the sea.</span>
+        </div>
+        <div class="footer-links" aria-label="Footer links">
+          <a href="#rooms">Rooms</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#book">Book</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-meta muted">
+          © <span data-year></span> Harborview Hotel. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
